@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Suriya.Dev — Personal introduction, educational background, technical interests, personal strengths, and career goals." />
+  <title>About Me | Suriya.Dev</title>
+
+  <script>
+    try {
+      document.documentElement.setAttribute("data-theme", localStorage.getItem("suriya-theme") || "dark");
+    } catch (e) {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <div id="page-loader" class="page-loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <span class="loader-brand">Suriya.Dev</span>
+  </div>
+
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="glow-orb glow-orb--1"></div>
+    <div class="glow-orb glow-orb--2"></div>
+  </div>
+
+  <header>
+    <nav class="navbar" aria-label="Primary Navigation">
+      <div class="navbar-inner">
+        <a href="index.html" class="brand-logo">&lt;Suriya<span>.Dev</span>/&gt;</a>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="about.html">About</a></li>
+          <li><a class="nav-link" href="education.html">Education</a></li>
+          <li><a class="nav-link" href="skills.html">Skills</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="certifications.html">Certifications</a></li>
+          <li><a class="nav-link" href="experience.html">Experience</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light mode" aria-pressed="false">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+          </button>
+          <button id="hamburger-btn" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <header class="page-header">
+        <h1 class="page-title">About Suriyakumar S</h1>
+        <p class="page-subtitle">
+          B.Tech Information Technology student from Sivagangai, India, building a strong foundation in frontend development and coding.
+        </p>
+      </header>
+
+      <!-- Asymmetric Lead Row: Narrative + Academic Snapshot -->
+      <section class="split-7-5" style="margin-bottom: 1.5rem;">
+        <article class="glass-panel">
+          <h2 class="section-heading"><i class="fa-solid fa-user-astronaut" aria-hidden="true"></i> Personal introduction</h2>
+          <p class="card-text" style="margin-bottom: 0.9rem;">
+            Hello, I am <strong>Suriyakumar S</strong> (<strong>Suriya.Dev</strong>) from <strong>Sivagangai, India</strong>. I am starting out in coding with a clear focus on frontend web development and building practical technical fundamentals step by step.
+          </p>
+          <p class="card-text">
+            Alongside my B.Tech studies, I enjoy exploring how clean HTML5, CSS3, and JavaScript come together to create responsive, easy-to-use interfaces.
+          </p>
+        </article>
+
+        <article class="glass-panel">
+          <h2 class="section-heading"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Academic snapshot</h2>
+          <p class="card-text" style="margin-bottom: 0.9rem;">
+            Currently pursuing <strong>B.Tech in Information Technology</strong> at <strong>Alagappa Chettiar Government College of Engineering and Technology</strong>.
+          </p>
+          <ul class="bullet-list">
+            <li>Department: Information Technology</li>
+            <li>Academic year: 2025 – 2029</li>
+            <li>Current CGPA: 7.6</li>
+            <li>Core focus: Web Development and Coding</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Structured 2x2 Specification Grid -->
+      <section class="grid-2" aria-label="Interests, Strengths and Goals">
+        <article class="glass-panel">
+          <h2 class="section-heading"><i class="fa-solid fa-compass" aria-hidden="true"></i> Career interests</h2>
+          <ul class="bullet-list">
+            <li>Frontend Web Development</li>
+            <li>Responsive Website Design &amp; UI Engineering</li>
+            <li>Full-Stack Development Foundations</li>
+            <li>Software Engineering &amp; Clean Code Practices</li>
+          </ul>
+        </article>
+
+        <article class="glass-panel">
+          <h2 class="section-heading"><i class="fa-solid fa-microchip" aria-hidden="true"></i> Technical interests</h2>
+          <ul class="bullet-list">
+            <li>Semantic HTML5, modular CSS3, and layout systems</li>
+            <li>JavaScript DOM manipulation and interactive interfaces</li>
+            <li>Structured programming and web development workflows</li>
+            <li>Modern dark-theme UI design and usability</li>
+          </ul>
+        </article>
+
+        <article class="glass-panel">
+          <h2 class="section-heading"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Personal strengths</h2>
+          <ul class="bullet-list">
+            <li>Quick learner when picking up new tools and concepts</li>
+            <li>Methodical debugging and troubleshooting</li>
+            <li>Consistent practice in web development and coding</li>
+            <li>Adaptability and focus on continuous improvement</li>
+          </ul>
+        </article>
+
+        <article class="glass-panel">
+          <h2 class="section-heading"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Career goals</h2>
+          <p class="card-text" style="margin-bottom: 0.85rem;">
+            <strong>Short-term:</strong> Master core frontend and full-stack development technologies while building real, hands-on coding projects during my B.Tech degree.
+          </p>
+          <p class="card-text">
+            <strong>Long-term:</strong> Grow into a skilled Software &amp; Frontend Developer capable of building reliable, user-focused web applications.
+          </p>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">&lt;Suriya<span>.Dev</span>/&gt;</a>
+        <p>&copy; <span id="current-year">2026</span> Suriya.Dev. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      </div>
+      <div class="visitor-box" aria-label="Visitor Counter">
+        <div class="visitor-row">
+          <i class="fa-solid fa-eye" style="color: var(--accent);" aria-hidden="true"></i>
+          <span>Browser visits (Demo):</span>
+          <span id="visitor-count" class="visitor-number">1</span>
+        </div>
+        <p class="visitor-note">
+          Demo counter stored locally in <code>localStorage</code>. A real shared visitor count across all users requires a backend API or analytics service.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+</body>
+</html>

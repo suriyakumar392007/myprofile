@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Academic timeline of Suriya.Dev — Degree, college, department, academic year, and educational achievements." />
+  <title>Education | Suriya.Dev</title>
+
+  <script>
+    try {
+      document.documentElement.setAttribute("data-theme", localStorage.getItem("suriya-theme") || "dark");
+    } catch (e) {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <div id="page-loader" class="page-loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <span class="loader-brand">Suriya.Dev</span>
+  </div>
+
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="glow-orb glow-orb--1"></div>
+    <div class="glow-orb glow-orb--2"></div>
+  </div>
+
+  <header>
+    <nav class="navbar" aria-label="Primary Navigation">
+      <div class="navbar-inner">
+        <a href="index.html" class="brand-logo">&lt;Suriya<span>.Dev</span>/&gt;</a>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link active" href="education.html">Education</a></li>
+          <li><a class="nav-link" href="skills.html">Skills</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="certifications.html">Certifications</a></li>
+          <li><a class="nav-link" href="experience.html">Experience</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light mode" aria-pressed="false">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+          </button>
+          <button id="hamburger-btn" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <header class="page-header">
+        <h1 class="page-title">Education timeline</h1>
+        <p class="page-subtitle">
+          Academic background of Suriyakumar S across college and higher secondary schooling.
+        </p>
+      </header>
+
+      <section aria-label="Education Timeline">
+        <div class="timeline">
+          <article class="glass-panel timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-meta">
+              <span class="badge"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 2025 – 2029</span>
+              <span class="badge">CGPA: 7.6</span>
+            </div>
+            <h2 class="timeline-role">Bachelor of Technology (B.Tech) — Information Technology</h2>
+            <p class="timeline-org">
+              Alagappa Chettiar Government College of Engineering and Technology &mdash; Department of Information Technology
+            </p>
+            <ul class="bullet-list">
+              <li>Technical focus: Web Development and Coding</li>
+              <li>Academic location: Tamil Nadu, India</li>
+              <li>Additional highlights: <span class="placeholder-tag">[Editable: Add clubs, events, or honors]</span></li>
+            </ul>
+          </article>
+
+          <article class="glass-panel timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-meta">
+              <span class="badge"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Completed (Prior to 2025)</span>
+              <span class="badge">Higher Secondary</span>
+            </div>
+            <h2 class="timeline-role">Higher Secondary Certificate (Class XII)</h2>
+            <p class="timeline-org">
+              Maharishi Vidya Mandir Matriculation Higher Secondary School
+            </p>
+            <ul class="bullet-list">
+              <li>Stream &amp; percentage: <span class="placeholder-tag">[Editable: Add stream and score if desired]</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">&lt;Suriya<span>.Dev</span>/&gt;</a>
+        <p>&copy; <span id="current-year">2026</span> Suriya.Dev. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      </div>
+      <div class="visitor-box" aria-label="Visitor Counter">
+        <div class="visitor-row">
+          <i class="fa-solid fa-eye" style="color: var(--accent);" aria-hidden="true"></i>
+          <span>Browser visits (Demo):</span>
+          <span id="visitor-count" class="visitor-number">1</span>
+        </div>
+        <p class="visitor-note">
+          Demo counter stored locally in <code>localStorage</code>. A real shared visitor count across all users requires a backend API or analytics service.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+</body>
+</html>
